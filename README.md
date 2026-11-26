@@ -9,3 +9,5 @@ The contract reduces each page to the closures it requires from earlier pages, o
 `audit(page_digests)` takes one to six comma-separated digests in the reader's chosen order. It combines stored effects and returns BALANCED, UNCLOSED, UNDERFLOW, MISMATCH, or UNKNOWN. Diagnostics point to zero-based pages and paragraphs. The fictional manual fixtures demonstrate both successful nesting and an unmatched closure caused by reversing the pages.
 
 Install `requirements-dev.txt`, then run `python -m pytest tests -q` and `genvm-lint check contracts/ScopeStackIndex.py`.
+
+[Submission](SUBMISSION.md) · [StudioNet proofs](LIVE_PROOFS.md)

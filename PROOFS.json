@@ -1,0 +1,182 @@
+{
+  "network": "StudioNet",
+  "source_commit": "91b61b44399c49f5c12a3cebbafbb3c8fd869007",
+  "transactions": [
+    {
+      "step": "deploy",
+      "signer": "0x0A15909B6D28c48eF72517317DC9c869CbB16fAF",
+      "nonce": "0x0",
+      "functionName": "deploy",
+      "args": [],
+      "fee_wei": "78852000002588",
+      "hash": "0xbf3e52534d7fb0872ce69c1f7f8ef8c55021b38d5e89197445ec7e4cdc407166",
+      "receipt": {
+        "hash": "0xbf3e52534d7fb0872ce69c1f7f8ef8c55021b38d5e89197445ec7e4cdc407166",
+        "address": "0xE30e28F62780d021B4baaDA729cE9838d166DE6A",
+        "status": "FINALIZED",
+        "execution": "SUCCESS",
+        "consensus": "MAJORITY_AGREE",
+        "leader_only": false,
+        "initial_validators": 5,
+        "agree_votes": 5,
+        "validator_execution_seen": true
+      }
+    },
+    {
+      "step": "opening",
+      "signer": "0x0A15909B6D28c48eF72517317DC9c869CbB16fAF",
+      "nonce": "0x1",
+      "functionName": "index_page",
+      "args": [
+        "stoneforger10/scope-stack-index/91b61b44399c49f5c12a3cebbafbb3c8fd869007/fixtures/opening.json",
+        "d8458f3a0cbeb160d47164cbbe91f3ce62499dc8c00882cd66ef5cc151f143dc"
+      ],
+      "fee_wei": "78852000002588",
+      "hash": "0xea06ee07f65bc8e8d97914cfa6c7d43d2074c561e026df8675232273b02d6114",
+      "receipt": {
+        "hash": "0xea06ee07f65bc8e8d97914cfa6c7d43d2074c561e026df8675232273b02d6114",
+        "address": "0xE30e28F62780d021B4baaDA729cE9838d166DE6A",
+        "status": "FINALIZED",
+        "execution": "SUCCESS",
+        "consensus": "MAJORITY_AGREE",
+        "leader_only": false,
+        "initial_validators": 5,
+        "agree_votes": 3,
+        "validator_execution_seen": true
+      }
+    },
+    {
+      "step": "closing",
+      "signer": "0x346b078caca7f803a3943a943d9B32E70f12E626",
+      "nonce": "0x0",
+      "functionName": "index_page",
+      "args": [
+        "stoneforger10/scope-stack-index/91b61b44399c49f5c12a3cebbafbb3c8fd869007/fixtures/closing.json",
+        "db98faa36d89bbb0df5e7123c6545bde5941d2185ebcd25235dd484a0c5b4138"
+      ],
+      "fee_wei": "78852000002588",
+      "hash": "0x22a4021d38d25a7f71acd8af5894acaba66ce46f381e90ac4f626c8364d20457",
+      "receipt": {
+        "hash": "0x22a4021d38d25a7f71acd8af5894acaba66ce46f381e90ac4f626c8364d20457",
+        "address": "0xE30e28F62780d021B4baaDA729cE9838d166DE6A",
+        "status": "FINALIZED",
+        "execution": "SUCCESS",
+        "consensus": "MAJORITY_AGREE",
+        "leader_only": false,
+        "initial_validators": 5,
+        "agree_votes": 3,
+        "validator_execution_seen": true
+      }
+    }
+  ],
+  "pages": {
+    "opening": {
+      "effect": {
+        "failure": null,
+        "remaining": [
+          [
+            "EXCEPTION",
+            0
+          ],
+          [
+            "EXAMPLE",
+            1
+          ]
+        ],
+        "required": []
+      },
+      "labels": [
+        "OPEN_EXCEPTION",
+        "OPEN_EXAMPLE",
+        "TEXT"
+      ],
+      "paragraphs": [
+        "The following section begins an exception to the default filing procedure.",
+        "A worked example begins here inside the exception section.",
+        "The form uses two fields for the receipt number and date."
+      ],
+      "sha256": "d8458f3a0cbeb160d47164cbbe91f3ce62499dc8c00882cd66ef5cc151f143dc",
+      "text": "{\n  \"paragraphs\": [\n    \"The following section begins an exception to the default filing procedure.\",\n    \"A worked example begins here inside the exception section.\",\n    \"The form uses two fields for the receipt number and date.\"\n  ]\n}\n",
+      "url": "https://raw.githubusercontent.com/stoneforger10/scope-stack-index/91b61b44399c49f5c12a3cebbafbb3c8fd869007/fixtures/opening.json"
+    },
+    "closing": {
+      "effect": {
+        "failure": null,
+        "remaining": [],
+        "required": [
+          [
+            "EXAMPLE",
+            0
+          ],
+          [
+            "EXCEPTION",
+            1
+          ]
+        ]
+      },
+      "labels": [
+        "CLOSE_EXAMPLE",
+        "CLOSE_EXCEPTION"
+      ],
+      "paragraphs": [
+        "This concludes the worked example.",
+        "This concludes the exception section. The default filing procedure resumes."
+      ],
+      "sha256": "db98faa36d89bbb0df5e7123c6545bde5941d2185ebcd25235dd484a0c5b4138",
+      "text": "{\n  \"paragraphs\": [\n    \"This concludes the worked example.\",\n    \"This concludes the exception section. The default filing procedure resumes.\"\n  ]\n}\n",
+      "url": "https://raw.githubusercontent.com/stoneforger10/scope-stack-index/91b61b44399c49f5c12a3cebbafbb3c8fd869007/fixtures/closing.json"
+    }
+  },
+  "test_faucets": [
+    {
+      "address": "0x0A15909B6D28c48eF72517317DC9c869CbB16fAF",
+      "requested_wei": "10000000000000000"
+    },
+    {
+      "address": "0x346b078caca7f803a3943a943d9B32E70f12E626",
+      "requested_wei": "10000000000000000"
+    }
+  ],
+  "address": "0xE30e28F62780d021B4baaDA729cE9838d166DE6A",
+  "source": {
+    "address": "0xE30e28F62780d021B4baaDA729cE9838d166DE6A",
+    "source_match": true,
+    "sha256": "ff1bea5cd133fc8ed3b687924553d36cfa079eba3a9e2f3ac571e3c24f99c26d"
+  },
+  "audits": {
+    "ordered": {
+      "chain": "d8458f3a0cbeb160d47164cbbe91f3ce62499dc8c00882cd66ef5cc151f143dc,db98faa36d89bbb0df5e7123c6545bde5941d2185ebcd25235dd484a0c5b4138",
+      "result": {
+        "status": "BALANCED"
+      }
+    },
+    "reversed": {
+      "chain": "db98faa36d89bbb0df5e7123c6545bde5941d2185ebcd25235dd484a0c5b4138,d8458f3a0cbeb160d47164cbbe91f3ce62499dc8c00882cd66ef5cc151f143dc",
+      "result": {
+        "actual": "EXAMPLE",
+        "page": 0,
+        "paragraph": 0,
+        "status": "UNDERFLOW"
+      }
+    },
+    "opening_only": {
+      "chain": "d8458f3a0cbeb160d47164cbbe91f3ce62499dc8c00882cd66ef5cc151f143dc",
+      "result": {
+        "openings": [
+          {
+            "kind": "EXCEPTION",
+            "page": 0,
+            "paragraph": 0
+          },
+          {
+            "kind": "EXAMPLE",
+            "page": 0,
+            "paragraph": 1
+          }
+        ],
+        "status": "UNCLOSED"
+      }
+    }
+  },
+  "verified": true
+}
